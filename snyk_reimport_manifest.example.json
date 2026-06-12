@@ -1,0 +1,16 @@
+[
+  {
+    "org_name": "My Org Name",
+    "owner": "my-github-org",
+    "repo_name": "my-repo",
+    "branch": "main",
+    "integration_type": "github-enterprise"
+  },
+  {
+    "org_name": "My Org Name",
+    "owner": "my-github-org",
+    "repo_name": "another-repo",
+    "branch": "master",
+    "integration_type": "github"
+  }
+]

@@ -1,0 +1,20 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor
+.vscode/
+.idea/
+
+# Generated output — contains real org/repo data, do not commit
+snyk_reimport_manifest.json
+*.csv
+
+# OS
+.DS_Store
